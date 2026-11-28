@@ -1,0 +1,35 @@
+name: Build Windows EXE
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Check out project
+        uses: actions/checkout@v4
+      - name: Set up Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+      - name: Build application and bundled runtime
+        run: mvn -B clean package javafx:jlink
+      - name: Install WiX Toolset
+        run: choco install wixtoolset --no-progress -y
+      - name: Create Windows installer EXE
+        shell: pwsh
+        run: |
+          $runtime = Resolve-Path "target/StudioFlowRuntime"
+          New-Item -ItemType Directory -Force -Path dist | Out-Null
+          jpackage --type exe --name StudioFlow --app-version 1.0.0 --vendor StudioFlow --module studioflow/studioflow.Main --runtime-image $runtime --dest dist --win-menu --win-shortcut --win-dir-chooser
+      - name: Upload Windows installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: StudioFlow-Windows-Installer
+          path: dist/*.exe
+          if-no-files-found: error
