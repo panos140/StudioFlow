@@ -1,0 +1,40 @@
+.root { -fx-font-family: "Segoe UI"; -fx-font-size: 12px; }
+.app-root { -fx-background-color: #11151b; }
+.header { -fx-background-color: #191f28; -fx-border-color: transparent transparent #2c3542 transparent; -fx-border-width: 0 0 1 0; }
+.brand { -fx-text-fill: #f2f5fa; -fx-font-size: 20px; -fx-font-weight: 800; -fx-letter-spacing: 2px; }
+.eyebrow,.section-label,.panel-title { -fx-text-fill: #8290a3; -fx-font-size: 10px; -fx-font-weight: 800; -fx-letter-spacing: 1.3px; }
+.header-clock { -fx-text-fill: #e6edf7; -fx-font-family: "Consolas"; -fx-font-size: 17px; }
+.on-air { -fx-text-fill: #ff626b; -fx-font-weight: 800; -fx-font-size: 11px; }
+.sidebar { -fx-background-color: #171d25; -fx-border-color: transparent #2b3440 transparent transparent; -fx-border-width: 0 1 0 0; }
+.nav-button { -fx-background-color: transparent; -fx-text-fill: #aab5c4; -fx-font-size: 12px; -fx-padding: 12 10; -fx-background-radius: 5; -fx-cursor: hand; }
+.nav-button:hover { -fx-background-color: #242d39; -fx-text-fill: white; }
+.nav-active { -fx-background-color: #263b52; -fx-text-fill: #70b8ff; -fx-border-color: transparent transparent transparent #49a5ff; -fx-border-width: 0 0 0 3; }
+.system-ready { -fx-text-fill: #58ce9b; -fx-font-size: 9px; -fx-font-weight: 800; }
+.workspace { -fx-background-color: #11151b; }
+.page-title { -fx-text-fill: #f0f3f8; -fx-font-size: 23px; -fx-font-weight: 700; }
+.muted-small { -fx-text-fill: #8290a3; -fx-font-size: 10px; }
+.panel { -fx-background-color: #1a212b; -fx-background-radius: 8; -fx-border-color: #2b3542; -fx-border-radius: 8; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.16), 12, 0.1, 0, 3); }
+.track-title { -fx-text-fill: #f0f4fa; -fx-font-size: 19px; -fx-font-weight: 700; }
+.playing-pill { -fx-text-fill: #65d8a5; -fx-background-color: #1d3b34; -fx-background-radius: 20; -fx-padding: 5 10; -fx-font-size: 9px; -fx-font-weight: 800; }
+.ready-pill { -fx-text-fill: #70b8ff; -fx-background-color: #20364c; -fx-background-radius: 20; -fx-padding: 5 10; -fx-font-size: 9px; -fx-font-weight: 800; }
+.next-time { -fx-text-fill: #70b8ff; -fx-font-size: 25px; -fx-font-family: "Consolas"; -fx-font-weight: 700; }
+.play-progress .track { -fx-background-color: #303b49; -fx-background-radius: 5; }
+.play-progress .bar { -fx-background-color: #42a5ff; -fx-background-radius: 5; -fx-background-insets: 0; }
+.time-label { -fx-text-fill: #8290a3; -fx-font-size: 10px; -fx-font-family: "Consolas"; }
+.control-button,.play-button { -fx-cursor: hand; -fx-background-radius: 5; -fx-min-width: 42px; -fx-min-height: 34px; }
+.control-button { -fx-background-color: #293442; -fx-text-fill: #dce5f0; -fx-border-color: #3a4655; -fx-border-radius: 5; }
+.control-button:hover { -fx-background-color: #35465a; }
+.play-button { -fx-background-color: #258de0; -fx-text-fill: white; -fx-font-weight: 800; -fx-min-width: 52px; }
+.play-button:hover,.accent-button:hover { -fx-background-color: #42a5ff; }
+.accent-button { -fx-background-color: #258de0; -fx-text-fill: white; -fx-font-size: 10px; -fx-font-weight: 800; -fx-padding: 10 14; -fx-background-radius: 5; -fx-cursor: hand; }
+.table-view { -fx-background-color: #171e27; -fx-border-color: #2c3542; -fx-border-radius: 4; -fx-background-radius: 4; }
+.table-view .column-header-background { -fx-background-color: #202a36; }
+.table-view .column-header,.table-view .filler { -fx-background-color: #202a36; -fx-border-color: transparent transparent #303c4b transparent; }
+.table-view .column-header .label { -fx-text-fill: #93a2b5; -fx-font-size: 9px; -fx-font-weight: 800; }
+.table-row-cell { -fx-background-color: #171e27; -fx-border-color: transparent transparent #26303b transparent; -fx-cell-size: 34px; }
+.table-row-cell:odd { -fx-background-color: #1a222d; }
+.table-row-cell:selected { -fx-background-color: #24415e; }
+.table-cell { -fx-text-fill: #d6deea; -fx-border-color: transparent; -fx-font-size: 11px; }
+.table-view .placeholder .label { -fx-text-fill: #8290a3; }
+.status-bar { -fx-background-color: #171d25; -fx-border-color: #2b3440 transparent transparent transparent; -fx-border-width: 1 0 0 0; }
+.separator .line { -fx-border-color: #303a47; }
